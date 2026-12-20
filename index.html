@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holo Shop – sklep z kartami Pokémon TCG w Krakowie</title>
+  <meta name="description" content="Holo Shop to sklep z kartami Pokémon TCG: boostery, zestawy, pojedyncze karty i akcesoria. Cotygodniowe turnieje w Krakowie i wysyłka w całej Polsce.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Holo Shop – karty Pokémon dla kolekcjonerów i graczy">
+  <meta property="og:description" content="Boostery, pojedyncze karty, akcesoria i turnieje co tydzień. Sprawdź ofertę Holo Shop.">
+  <meta property="og:image" content="https://LOGIN.github.io/rwd-holo-shop/img/og-image.png">
+  <meta property="og:url" content="https://LOGIN.github.io/rwd-holo-shop/">
+
+  <!-- Kroje z karty projektu: Fredoka (nagłówki), Nunito Sans (tekst) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Jedyny plik własnych stylów -->
+  <link href="style.css" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Holo Shop",
+    "description": "Sklep z kartami kolekcjonerskimi Pokémon TCG, akcesoriami dla kolekcjonerów i cotygodniowymi turniejami.",
+    "url": "https://LOGIN.github.io/rwd-holo-shop/",
+    "image": "https://LOGIN.github.io/rwd-holo-shop/img/og-image.png",
+    "email": "kontakt@holoshop.pl",
+    "telephone": "+48 600 123 456",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Karmelicka 21",
+      "addressLocality": "Kraków",
+      "postalCode": "31-128",
+      "addressCountry": "PL"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "12:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-marka" aria-label="Menu główne">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Holo <span>Shop</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuGlowne" aria-controls="menuGlowne" aria-expanded="false" aria-label="Pokaż menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuGlowne">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Strona główna</a></li>
+            <li class="nav-item"><a class="nav-link" href="sklep.html">Sklep</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h1>Karty Pokémon <span>dla kolekcjonerów i graczy</span></h1>
+            <p class="lead my-4">Boostery z najnowszych dodatków, pojedyncze karty do talii i akcesoria, które chronią Twoją kolekcję. W każdą sobotę gramy turnieje w naszym sklepie w Krakowie.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-cta btn-lg" href="sklep.html">Przejdź do sklepu</a>
+              <a class="btn btn-outline-light btn-lg" href="kontakt.html">Zapisz się na turniej</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img src="img/hero.svg" class="img-fluid" width="640" height="480" alt="Trzy błyszczące karty kolekcjonerskie ułożone w wachlarz na granatowym tle">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O NAS -->
+    <section id="o-nas" class="sekcja">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-5">
+            <img src="img/o-nas.svg" class="img-fluid rounded-4" width="640" height="480" alt="Gablota w sklepie z boosterami i kartami nad ladą">
+          </div>
+          <div class="col-lg-7">
+            <h2 class="tytul-sekcji">O nas</h2>
+            <p>Holo Shop założyło dwoje kolekcjonerów, którzy zbierają karty od dzieciństwa. Chcieliśmy miejsca, gdzie można spokojnie obejrzeć karty, poradzić się przy budowaniu talii i znaleźć ludzi do gry.</p>
+            <p>Sprzedajemy wyłącznie oryginalne produkty od oficjalnych dystrybutorów. Każdą pojedynczą kartę sprawdzamy i opisujemy jej stan, zanim trafi do sprzedaży.</p>
+            <ul class="list-unstyled mt-4 mb-0">
+              <li class="mb-2"><strong>Ponad 3000</strong> pojedynczych kart na stanie</li>
+              <li class="mb-2"><strong>Turnieje co sobotę</strong> dla początkujących i zaawansowanych</li>
+              <li><strong>Wysyłka w 24 h</strong> w całej Polsce</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section id="oferta" class="sekcja sekcja-jasna">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="tytul-sekcji">Oferta</h2>
+          <p class="mb-0">Wszystko, czego potrzebujesz, żeby zbierać i grać.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-marka h-100">
+              <img src="img/oferta-boostery.svg" class="card-img-top" width="600" height="400" alt="Trzy zafoliowane boostery z kartami w różnych kolorach">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">Boostery i zestawy</h3>
+                <p class="card-text">Pojedyncze boostery, Elite Trainer Boxy i zestawy startowe z aktualnych i starszych dodatków.</p>
+                <a class="btn btn-marka mt-auto align-self-start" href="sklep.html">Zobacz boostery</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-marka h-100">
+              <img src="img/oferta-single.svg" class="card-img-top" width="600" height="400" alt="Błyszcząca karta w przezroczystej koszulce obok lupy">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">Pojedyncze karty</h3>
+                <p class="card-text">Brakuje Ci jednej karty do talii albo kolekcji? Wybierz z ponad 3000 kart z opisanym stanem.</p>
+                <a class="btn btn-marka mt-auto align-self-start" href="sklep.html">Szukaj kart</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-marka h-100">
+              <img src="img/oferta-turnieje.svg" class="card-img-top" width="600" height="400" alt="Stół do gry z kartami dwóch graczy i pucharem nad nim">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">Turnieje i wymiany</h3>
+                <p class="card-text">W każdą sobotę o 12:00 turniej w formacie Standard, a po nim wymiany kart przy wspólnym stole.</p>
+                <a class="btn btn-marka mt-auto align-self-start" href="kontakt.html">Zapisz się</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WYRÓŻNIONE PRODUKTY -->
+    <section id="produkty" class="sekcja">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="tytul-sekcji">Wyróżnione produkty</h2>
+          <p class="mb-0">Najczęściej wybierane przez naszych klientów w tym miesiącu.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-marka h-100">
+              <img src="img/produkt-booster.svg" class="card-img-top" width="600" height="600" alt="Czerwony booster z kartami w zafoliowanym opakowaniu">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">Booster – najnowszy dodatek</h3>
+                <p class="card-text">10 kart w opakowaniu, w tym co najmniej jedna karta holo.</p>
+                <p><span class="badge badge-cena">24,99 zł</span></p>
+                <a class="btn btn-cta mt-auto align-self-start" href="sklep.html">Kup w sklepie</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-marka h-100">
+              <img src="img/produkt-album.svg" class="card-img-top" width="600" height="600" alt="Granatowy album na karty z żółtą gwiazdą na okładce">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">Album na 360 kart</h3>
+                <p class="card-text">Twarda okładka, kieszenie bez kwasu i zamek, który chroni karty przed kurzem.</p>
+                <p><span class="badge badge-cena">89,99 zł</span></p>
+                <a class="btn btn-cta mt-auto align-self-start" href="sklep.html">Kup w sklepie</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-marka h-100">
+              <img src="img/produkt-koszulki.svg" class="card-img-top" width="600" height="600" alt="Stos przezroczystych koszulek ochronnych na karty z czerwonym pudełkiem">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h4">Koszulki ochronne, 100 szt.</h3>
+                <p class="card-text">Matowe koszulki do gry turniejowej, pasują do standardowych kart.</p>
+                <p><span class="badge badge-cena">29,99 zł</span></p>
+                <a class="btn btn-cta mt-auto align-self-start" href="sklep.html">Kup w sklepie</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="stopka">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h2>Holo Shop</h2>
+          <p class="mb-0">Sklep z kartami Pokémon TCG i miejsce spotkań kolekcjonerów w Krakowie.</p>
+        </div>
+        <div class="col-md-4">
+          <h2>Kontakt</h2>
+          <address class="mb-0">
+            ul. Karmelicka 21, 31-128 Kraków<br>
+            tel. <a href="tel:+48600123456">600 123 456</a><br>
+            e-mail: <a href="mailto:kontakt@holoshop.pl">kontakt@holoshop.pl</a><br>
+            pon.–pt. 12:00–20:00, sob. 10:00–18:00
+          </address>
+        </div>
+        <div class="col-md-4">
+          <h2>Na skróty</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="sklep.html">Sklep</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="stopka-dol text-center small">
+        © 2026 Holo Shop. Pokémon jest znakiem towarowym jego właścicieli; Holo Shop jest niezależnym sprzedawcą.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

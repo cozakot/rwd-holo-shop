@@ -1,0 +1,235 @@
+/* =========================================================
+   Holo Shop – jedyny plik własnych stylów serwisu
+   Bootstrap 5.3.3 ładowany z CDN w <head> każdej strony.
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   SEKCJA 1. Kolory i kroje marki (z karty projektu)
+   Kolory i kroje używamy WYŁĄCZNIE przez te zmienne.
+   --------------------------------------------------------- */
+:root {
+  --kolor-wiodacy: #1e3a8a;      /* primary: granatowy */
+  --kolor-pomocniczy: #facc15;   /* secondary: żółty (tło/akcent, nie tekst na białym) */
+  --kolor-cta: #c62828;          /* przycisk akcji: czerwony */
+  --kolor-tekst: #1f2937;        /* tekst */
+
+  --kolor-wiodacy-ciemny: #172f73;
+  --kolor-cta-ciemny: #a61f1f;
+  --kolor-tlo-jasne: #eef2ff;
+  --kolor-cien: rgba(0, 0, 0, 0.12);
+  --kolor-linia-jasna: rgba(255, 255, 255, 0.3);
+
+  --kroj-naglowki: "Fredoka", system-ui, sans-serif;
+  --kroj-tekst: "Nunito Sans", system-ui, sans-serif;
+
+  /* Bootstrap: kolor wiodący jako R, G, B */
+  --bs-primary: #1e3a8a;
+  --bs-primary-rgb: 30, 58, 138;
+  --bs-body-color: #1f2937;
+  --bs-body-font-family: var(--kroj-tekst);
+  --bs-link-color: #1e3a8a;
+  --bs-link-color-rgb: 30, 58, 138;
+  --bs-link-hover-color: #172f73;
+  --bs-link-hover-color-rgb: 23, 47, 115;
+}
+
+/* ---------------------------------------------------------
+   SEKCJA 2. Typografia i układ ogólny
+   --------------------------------------------------------- */
+body {
+  font-family: var(--kroj-tekst);
+  color: var(--kolor-tekst);
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+}
+
+.sekcja {
+  padding-block: 4rem;
+}
+
+.sekcja-jasna {
+  background-color: var(--kolor-tlo-jasne);
+}
+
+.tytul-sekcji {
+  color: var(--kolor-wiodacy);
+  margin-bottom: 0.75rem;
+}
+
+.tytul-sekcji::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 0.35rem;
+  margin-top: 0.5rem;
+  border-radius: 1rem;
+  background-color: var(--kolor-pomocniczy);
+}
+
+.text-center .tytul-sekcji::after {
+  margin-inline: auto;
+}
+
+/* ---------------------------------------------------------
+   SEKCJA 3. Obszar dotyku min. 44 × 44 px (NIE USUWAĆ)
+   --------------------------------------------------------- */
+.btn,
+.nav-link,
+.navbar-toggler,
+.page-link,
+.navbar-brand {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.btn,
+.nav-link,
+.page-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------------------------------------------------------
+   SEKCJA 4. Komponenty Bootstrapa we własnym stylu
+   --------------------------------------------------------- */
+
+/* Navbar */
+.navbar-marka {
+  background-color: var(--kolor-wiodacy);
+}
+
+.navbar-marka .navbar-brand {
+  color: #fff;
+  font-size: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.navbar-marka .navbar-brand span {
+  color: var(--kolor-pomocniczy);
+}
+
+.navbar-marka .nav-link {
+  color: #fff;
+  justify-content: flex-start;
+  border-bottom: 3px solid transparent;
+}
+
+.navbar-marka .nav-link:hover,
+.navbar-marka .nav-link:focus-visible {
+  color: var(--kolor-pomocniczy);
+}
+
+.navbar-marka .nav-link.active {
+  color: var(--kolor-pomocniczy);
+  border-bottom-color: var(--kolor-pomocniczy);
+}
+
+/* Przycisk akcji (CTA) */
+.btn-cta {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--kolor-cta);
+  --bs-btn-border-color: var(--kolor-cta);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--kolor-cta-ciemny);
+  --bs-btn-hover-border-color: var(--kolor-cta-ciemny);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--kolor-cta-ciemny);
+  --bs-btn-active-border-color: var(--kolor-cta-ciemny);
+  font-weight: 700;
+  border-radius: 2rem;
+  padding-inline: 1.5rem;
+}
+
+/* Przycisk główny w kolorze marki */
+.btn-marka {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--kolor-wiodacy);
+  --bs-btn-border-color: var(--kolor-wiodacy);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--kolor-wiodacy-ciemny);
+  --bs-btn-hover-border-color: var(--kolor-wiodacy-ciemny);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--kolor-wiodacy-ciemny);
+  --bs-btn-active-border-color: var(--kolor-wiodacy-ciemny);
+  font-weight: 700;
+  border-radius: 2rem;
+}
+
+/* Hero */
+.hero {
+  background-color: var(--kolor-wiodacy);
+  color: #fff;
+  padding-block: 3rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.hero h1 span {
+  color: var(--kolor-pomocniczy);
+}
+
+/* Karty */
+.card-marka {
+  border: 0;
+  border-top: 0.4rem solid var(--kolor-pomocniczy);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 0.5rem 1.25rem var(--kolor-cien);
+  transition: transform 0.2s ease;
+}
+
+.card-marka .card-img-top {
+  height: auto;
+  background-color: var(--kolor-tlo-jasne);
+}
+
+.card-marka:hover {
+  transform: translateY(-4px);
+}
+
+.card-marka .card-title {
+  color: var(--kolor-wiodacy);
+}
+
+/* Etykieta z ceną */
+.badge-cena {
+  background-color: var(--kolor-pomocniczy);
+  color: var(--kolor-tekst);
+  font-size: 1rem;
+}
+
+/* Stopka */
+.stopka {
+  background-color: var(--kolor-wiodacy);
+  color: #fff;
+  padding-block: 3rem 1.5rem;
+}
+
+.stopka h2 {
+  font-size: 1.25rem;
+  color: var(--kolor-pomocniczy);
+}
+
+.stopka a {
+  color: #fff;
+}
+
+.stopka a:hover,
+.stopka a:focus-visible {
+  color: var(--kolor-pomocniczy);
+}
+
+.stopka-dol {
+  border-top: 1px solid var(--kolor-linia-jasna);
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
