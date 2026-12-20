@@ -13,14 +13,24 @@
   --kolor-cta: #c62828;          /* przycisk akcji: czerwony */
   --kolor-tekst: #1f2937;        /* tekst */
 
-  --kolor-wiodacy-ciemny: #172f73;
+  /* odcienie pochodne kolorów z karty */
+  --kolor-wiodacy-ciemny: #142a66;
+  --kolor-wiodacy-najciemniejszy: #0d1d4a;
   --kolor-cta-ciemny: #a61f1f;
   --kolor-tlo-jasne: #eef2ff;
-  --kolor-cien: rgba(0, 0, 0, 0.12);
-  --kolor-linia-jasna: rgba(255, 255, 255, 0.3);
+  --kolor-obramowanie: #dbe2f5;
+  --kolor-cien: rgba(13, 29, 74, 0.12);
+  --kolor-cien-mocny: rgba(13, 29, 74, 0.35);
+  --kolor-linia-jasna: rgba(255, 255, 255, 0.2);
+  --kolor-szklo: rgba(255, 255, 255, 0.08);
+  --kolor-menu-tlo: rgba(20, 42, 102, 0.92);
+  --kolor-poswiata-zolta: rgba(250, 204, 21, 0.28);
+  --kolor-poswiata-czerwona: rgba(198, 40, 40, 0.3);
 
   --kroj-naglowki: "Fredoka", system-ui, sans-serif;
   --kroj-tekst: "Nunito Sans", system-ui, sans-serif;
+
+  --promien: 1.25rem;
 
   /* Bootstrap: kolor wiodący jako R, G, B */
   --bs-primary: #1e3a8a;
@@ -29,8 +39,8 @@
   --bs-body-font-family: var(--kroj-tekst);
   --bs-link-color: #1e3a8a;
   --bs-link-color-rgb: 30, 58, 138;
-  --bs-link-hover-color: #172f73;
-  --bs-link-hover-color-rgb: 23, 47, 115;
+  --bs-link-hover-color: #142a66;
+  --bs-link-hover-color-rgb: 20, 42, 102;
 }
 
 /* ---------------------------------------------------------
@@ -45,33 +55,36 @@ h1, h2, h3, h4, h5, h6,
 .navbar-brand {
   font-family: var(--kroj-naglowki);
   font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .sekcja {
-  padding-block: 4rem;
+  padding-block: 5rem;
 }
 
 .sekcja-jasna {
   background-color: var(--kolor-tlo-jasne);
 }
 
+/* mały napis nad tytułem sekcji */
+.nadtytul {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--kolor-wiodacy);
+  margin-bottom: 0.5rem;
+}
+
 .tytul-sekcji {
   color: var(--kolor-wiodacy);
-  margin-bottom: 0.75rem;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  margin-bottom: 1rem;
 }
 
-.tytul-sekcji::after {
-  content: "";
-  display: block;
-  width: 4rem;
-  height: 0.35rem;
-  margin-top: 0.5rem;
-  border-radius: 1rem;
-  background-color: var(--kolor-pomocniczy);
-}
-
-.text-center .tytul-sekcji::after {
-  margin-inline: auto;
+.tytul-sekcji span {
+  box-shadow: inset 0 -0.35em 0 var(--kolor-pomocniczy);
 }
 
 /* ---------------------------------------------------------
@@ -98,17 +111,16 @@ h1, h2, h3, h4, h5, h6,
    SEKCJA 4. Komponenty Bootstrapa we własnym stylu
    --------------------------------------------------------- */
 
-/* Navbar */
+/* Navbar: przyklejony, półprzezroczysty */
 .navbar-marka {
-  background-color: var(--kolor-wiodacy);
+  background-color: var(--kolor-menu-tlo);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--kolor-linia-jasna);
 }
 
 .navbar-marka .navbar-brand {
   color: #fff;
-  font-size: 1.5rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
+  font-size: 1.6rem;
 }
 
 .navbar-marka .navbar-brand span {
@@ -118,7 +130,9 @@ h1, h2, h3, h4, h5, h6,
 .navbar-marka .nav-link {
   color: #fff;
   justify-content: flex-start;
-  border-bottom: 3px solid transparent;
+  font-weight: 700;
+  border-radius: 2rem;
+  padding-inline: 1rem;
 }
 
 .navbar-marka .nav-link:hover,
@@ -127,11 +141,26 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .navbar-marka .nav-link.active {
-  color: var(--kolor-pomocniczy);
-  border-bottom-color: var(--kolor-pomocniczy);
+  color: var(--kolor-tekst);
+  background-color: var(--kolor-pomocniczy);
 }
 
-/* Przycisk akcji (CTA) */
+.navbar-marka .navbar-toggler {
+  border-color: var(--kolor-linia-jasna);
+}
+
+/* Przyciski */
+.btn {
+  font-weight: 700;
+  border-radius: 2rem;
+  padding-inline: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
 .btn-cta {
   --bs-btn-color: #fff;
   --bs-btn-bg: var(--kolor-cta);
@@ -142,12 +171,9 @@ h1, h2, h3, h4, h5, h6,
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: var(--kolor-cta-ciemny);
   --bs-btn-active-border-color: var(--kolor-cta-ciemny);
-  font-weight: 700;
-  border-radius: 2rem;
-  padding-inline: 1.5rem;
+  box-shadow: 0 0.5rem 1.25rem var(--kolor-poswiata-czerwona);
 }
 
-/* Przycisk główny w kolorze marki */
 .btn-marka {
   --bs-btn-color: #fff;
   --bs-btn-bg: var(--kolor-wiodacy);
@@ -158,64 +184,232 @@ h1, h2, h3, h4, h5, h6,
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: var(--kolor-wiodacy-ciemny);
   --bs-btn-active-border-color: var(--kolor-wiodacy-ciemny);
-  font-weight: 700;
-  border-radius: 2rem;
 }
 
 /* Hero */
 .hero {
-  background-color: var(--kolor-wiodacy);
+  position: relative;
+  overflow: hidden;
   color: #fff;
-  padding-block: 3rem;
+  padding-block: 4rem 6rem;
+  background:
+    radial-gradient(circle at 78% 35%, var(--kolor-poswiata-zolta), transparent 40%),
+    radial-gradient(circle at 5% 100%, var(--kolor-poswiata-czerwona), transparent 40%),
+    linear-gradient(135deg, var(--kolor-wiodacy-najciemniejszy), var(--kolor-wiodacy));
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-size: clamp(2.3rem, 6vw, 4rem);
+  line-height: 1.05;
 }
 
 .hero h1 span {
   color: var(--kolor-pomocniczy);
 }
 
-/* Karty */
-.card-marka {
-  border: 0;
-  border-top: 0.4rem solid var(--kolor-pomocniczy);
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 0.5rem 1.25rem var(--kolor-cien);
-  transition: transform 0.2s ease;
+.hero .lead {
+  max-width: 34rem;
 }
 
-.card-marka .card-img-top {
+.hero-etykieta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 2rem;
+  border: 1px solid var(--kolor-linia-jasna);
+  background-color: var(--kolor-szklo);
+  color: var(--kolor-pomocniczy);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* wachlarz kart w hero */
+.hero-karty {
+  position: relative;
+  aspect-ratio: 5 / 4;
+  max-width: 540px;
+  margin-inline: auto;
+}
+
+.hero-karta {
+  position: absolute;
+  width: 44%;
   height: auto;
-  background-color: var(--kolor-tlo-jasne);
+  border-radius: 4.5% / 3.2%;
+  box-shadow: 0 1.5rem 3rem var(--kolor-cien-mocny);
+  transition: translate 0.3s ease, rotate 0.3s ease;
 }
 
-.card-marka:hover {
-  transform: translateY(-4px);
+.hero-karta-lewa {
+  left: 3%;
+  top: 14%;
+  rotate: -12deg;
 }
 
-.card-marka .card-title {
+.hero-karta-srodek {
+  left: 28%;
+  top: 2%;
+  z-index: 2;
+}
+
+.hero-karta-prawa {
+  right: 3%;
+  top: 14%;
+  rotate: 12deg;
+}
+
+.hero-karta:hover {
+  translate: 0 -12px;
+  z-index: 3;
+}
+
+/* Kafelki z liczbami (karty Bootstrapa) */
+.liczby {
+  margin-top: -3.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.kafelek-liczba {
+  border: 0;
+  border-radius: var(--promien);
+  box-shadow: 0 1rem 2.5rem var(--kolor-cien);
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.kafelek-liczba strong {
+  display: block;
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+  font-size: 2.2rem;
+  color: var(--kolor-wiodacy);
+  line-height: 1.1;
+}
+
+/* Karty oferty */
+.card-oferta {
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: var(--promien);
+  padding: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-oferta:hover {
+  transform: translateY(-6px);
+  border-color: var(--kolor-pomocniczy);
+  box-shadow: 0 1rem 2.5rem var(--kolor-cien);
+}
+
+.card-oferta .numer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 1rem;
+  background-color: var(--kolor-wiodacy);
+  color: var(--kolor-pomocniczy);
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.card-oferta .card-title {
   color: var(--kolor-wiodacy);
 }
 
-/* Etykieta z ceną */
-.badge-cena {
+/* Karty produktów */
+.card-produkt {
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: var(--promien);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-produkt:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1.25rem 3rem var(--kolor-cien);
+}
+
+.card-produkt .foto {
+  background:
+    radial-gradient(circle at 50% 40%, #fff, var(--kolor-tlo-jasne) 70%);
+  padding: 1.5rem;
+}
+
+.card-produkt .card-img-top {
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.card-produkt:hover .card-img-top {
+  transform: scale(1.05) rotate(-1deg);
+}
+
+.card-produkt .card-title {
+  color: var(--kolor-wiodacy);
+}
+
+.card-produkt .kategoria {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--kolor-wiodacy);
+}
+
+.cena {
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: var(--kolor-tekst);
+}
+
+/* Etykieta (badge) w kolorze marki */
+.badge-marka {
   background-color: var(--kolor-pomocniczy);
   color: var(--kolor-tekst);
-  font-size: 1rem;
+  border-radius: 2rem;
+  padding: 0.4em 0.8em;
+}
+
+/* Pasek z wezwaniem do działania */
+.pasek-cta {
+  background-color: var(--kolor-pomocniczy);
+  color: var(--kolor-tekst);
+  border-radius: calc(var(--promien) * 1.5);
+  padding: 3rem 2rem;
+}
+
+.pasek-cta h2 {
+  color: var(--kolor-tekst);
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
 }
 
 /* Stopka */
 .stopka {
-  background-color: var(--kolor-wiodacy);
+  background-color: var(--kolor-wiodacy-najciemniejszy);
   color: #fff;
-  padding-block: 3rem 1.5rem;
+  padding-block: 4rem 1.5rem;
 }
 
 .stopka h2 {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
+  color: var(--kolor-pomocniczy);
+}
+
+.stopka .marka {
+  font-family: var(--kroj-naglowki);
+  font-size: 1.75rem;
+  color: #fff;
+}
+
+.stopka .marka span {
   color: var(--kolor-pomocniczy);
 }
 
@@ -230,6 +424,17 @@ h1, h2, h3, h4, h5, h6,
 
 .stopka-dol {
   border-top: 1px solid var(--kolor-linia-jasna);
-  margin-top: 2rem;
-  padding-top: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+}
+
+/* Ograniczenie animacji dla osób, które je wyłączyły */
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .hero-karta,
+  .card-oferta,
+  .card-produkt,
+  .card-produkt .card-img-top {
+    transition: none;
+  }
 }

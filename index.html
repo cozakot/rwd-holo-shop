@@ -10,8 +10,8 @@
   <meta property="og:locale" content="pl_PL">
   <meta property="og:title" content="Holo Shop – karty Pokémon dla kolekcjonerów i graczy">
   <meta property="og:description" content="Boostery, pojedyncze karty, akcesoria i turnieje co tydzień. Sprawdź ofertę Holo Shop.">
-  <meta property="og:image" content="https://LOGIN.github.io/rwd-holo-shop/img/og-image.png">
-  <meta property="og:url" content="https://LOGIN.github.io/rwd-holo-shop/">
+  <meta property="og:image" content="https://cozakot.github.io/rwd-holo-shop/img/og-image.png">
+  <meta property="og:url" content="https://cozakot.github.io/rwd-holo-shop/">
 
   <!-- Kroje z karty projektu: Fredoka (nagłówki), Nunito Sans (tekst) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,8 +30,8 @@
     "@type": "Store",
     "name": "Holo Shop",
     "description": "Sklep z kartami kolekcjonerskimi Pokémon TCG, akcesoriami dla kolekcjonerów i cotygodniowymi turniejami.",
-    "url": "https://LOGIN.github.io/rwd-holo-shop/",
-    "image": "https://LOGIN.github.io/rwd-holo-shop/img/og-image.png",
+    "url": "https://cozakot.github.io/rwd-holo-shop/",
+    "image": "https://cozakot.github.io/rwd-holo-shop/img/og-image.png",
     "email": "kontakt@holoshop.pl",
     "telephone": "+48 600 123 456",
     "priceRange": "$$",
@@ -61,7 +61,7 @@
 </head>
 <body>
 
-  <header>
+  <header class="sticky-top">
     <nav class="navbar navbar-expand-lg navbar-dark navbar-marka" aria-label="Menu główne">
       <div class="container">
         <a class="navbar-brand" href="index.html">Holo <span>Shop</span></a>
@@ -69,7 +69,7 @@
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="menuGlowne">
-          <ul class="navbar-nav ms-auto">
+          <ul class="navbar-nav ms-auto gap-lg-1 py-2 py-lg-0">
             <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Strona główna</a></li>
             <li class="nav-item"><a class="nav-link" href="sklep.html">Sklep</a></li>
             <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
@@ -85,8 +85,9 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <div class="row align-items-center g-4">
+        <div class="row align-items-center g-5">
           <div class="col-lg-6">
+            <p class="hero-etykieta mb-4">★ Nowe boostery już w sklepie</p>
             <h1>Karty Pokémon <span>dla kolekcjonerów i graczy</span></h1>
             <p class="lead my-4">Boostery z najnowszych dodatków, pojedyncze karty do talii i akcesoria, które chronią Twoją kolekcję. W każdą sobotę gramy turnieje w naszym sklepie w Krakowie.</p>
             <div class="d-flex flex-wrap gap-3">
@@ -95,28 +96,51 @@
             </div>
           </div>
           <div class="col-lg-6">
-            <img src="img/hero.svg" class="img-fluid" width="640" height="480" alt="Trzy błyszczące karty kolekcjonerskie ułożone w wachlarz na granatowym tle">
+            <div class="hero-karty">
+              <img src="img/karta-mewtwo.webp" class="hero-karta hero-karta-lewa" width="500" height="698" alt="Karta Pokémon Mewtwo z fioletową ilustracją i atakami Reflective Barrier oraz Psyslash">
+              <img src="img/karta-charizard.webp" class="hero-karta hero-karta-srodek" width="500" height="698" alt="Błyszcząca karta holo Charizard z pomarańczowym smokiem na złotym tle">
+              <img src="img/karta-bulbasaur.webp" class="hero-karta hero-karta-prawa" width="500" height="698" alt="Karta Pokémon Bulbasaur z ilustracją na całą kartę, przedstawiającą zielony las">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- LICZBY -->
+    <div class="container liczby">
+      <div class="row g-3 g-md-4">
+        <div class="col-md-4">
+          <div class="card kafelek-liczba h-100">
+            <strong>3000+</strong>
+            pojedynczych kart na stanie
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card kafelek-liczba h-100">
+            <strong>co sobotę</strong>
+            turnieje dla początkujących i zaawansowanych
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card kafelek-liczba h-100">
+            <strong>24 h</strong>
+            wysyłka zamówień w całej Polsce
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- O NAS -->
     <section id="o-nas" class="sekcja">
       <div class="container">
-        <div class="row align-items-center g-4 g-lg-5">
+        <div class="row g-4 g-lg-5 align-items-center">
           <div class="col-lg-5">
-            <img src="img/o-nas.svg" class="img-fluid rounded-4" width="640" height="480" alt="Gablota w sklepie z boosterami i kartami nad ladą">
+            <p class="nadtytul">O nas</p>
+            <h2 class="tytul-sekcji">Sklep zrobiony <span>przez kolekcjonerów</span></h2>
           </div>
           <div class="col-lg-7">
-            <h2 class="tytul-sekcji">O nas</h2>
             <p>Holo Shop założyło dwoje kolekcjonerów, którzy zbierają karty od dzieciństwa. Chcieliśmy miejsca, gdzie można spokojnie obejrzeć karty, poradzić się przy budowaniu talii i znaleźć ludzi do gry.</p>
-            <p>Sprzedajemy wyłącznie oryginalne produkty od oficjalnych dystrybutorów. Każdą pojedynczą kartę sprawdzamy i opisujemy jej stan, zanim trafi do sprzedaży.</p>
-            <ul class="list-unstyled mt-4 mb-0">
-              <li class="mb-2"><strong>Ponad 3000</strong> pojedynczych kart na stanie</li>
-              <li class="mb-2"><strong>Turnieje co sobotę</strong> dla początkujących i zaawansowanych</li>
-              <li><strong>Wysyłka w 24 h</strong> w całej Polsce</li>
-            </ul>
+            <p class="mb-0">Sprzedajemy wyłącznie oryginalne produkty od oficjalnych dystrybutorów. Każdą pojedynczą kartę sprawdzamy i opisujemy jej stan, zanim trafi do sprzedaży, więc wiesz dokładnie, co kupujesz.</p>
           </div>
         </div>
       </div>
@@ -126,34 +150,34 @@
     <section id="oferta" class="sekcja sekcja-jasna">
       <div class="container">
         <div class="text-center mb-5">
-          <h2 class="tytul-sekcji">Oferta</h2>
-          <p class="mb-0">Wszystko, czego potrzebujesz, żeby zbierać i grać.</p>
+          <p class="nadtytul">Oferta</p>
+          <h2 class="tytul-sekcji">Wszystko, czego potrzebujesz, <span>żeby zbierać i grać</span></h2>
         </div>
         <div class="row g-4">
           <div class="col-md-6 col-lg-4">
-            <article class="card card-marka h-100">
-              <img src="img/oferta-boostery.svg" class="card-img-top" width="600" height="400" alt="Trzy zafoliowane boostery z kartami w różnych kolorach">
+            <article class="card card-oferta h-100">
               <div class="card-body d-flex flex-column">
+                <span class="numer" aria-hidden="true">01</span>
                 <h3 class="card-title h4">Boostery i zestawy</h3>
-                <p class="card-text">Pojedyncze boostery, Elite Trainer Boxy i zestawy startowe z aktualnych i starszych dodatków.</p>
+                <p class="card-text">Pojedyncze boostery, Elite Trainer Boxy i zestawy startowe z aktualnych i starszych dodatków, także japońskich.</p>
                 <a class="btn btn-marka mt-auto align-self-start" href="sklep.html">Zobacz boostery</a>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card card-marka h-100">
-              <img src="img/oferta-single.svg" class="card-img-top" width="600" height="400" alt="Błyszcząca karta w przezroczystej koszulce obok lupy">
+            <article class="card card-oferta h-100">
               <div class="card-body d-flex flex-column">
+                <span class="numer" aria-hidden="true">02</span>
                 <h3 class="card-title h4">Pojedyncze karty</h3>
-                <p class="card-text">Brakuje Ci jednej karty do talii albo kolekcji? Wybierz z ponad 3000 kart z opisanym stanem.</p>
+                <p class="card-text">Brakuje Ci jednej karty do talii albo kolekcji? Wybierz z ponad 3000 kart, każda z opisanym stanem.</p>
                 <a class="btn btn-marka mt-auto align-self-start" href="sklep.html">Szukaj kart</a>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card card-marka h-100">
-              <img src="img/oferta-turnieje.svg" class="card-img-top" width="600" height="400" alt="Stół do gry z kartami dwóch graczy i pucharem nad nim">
+            <article class="card card-oferta h-100">
               <div class="card-body d-flex flex-column">
+                <span class="numer" aria-hidden="true">03</span>
                 <h3 class="card-title h4">Turnieje i wymiany</h3>
                 <p class="card-text">W każdą sobotę o 12:00 turniej w formacie Standard, a po nim wymiany kart przy wspólnym stole.</p>
                 <a class="btn btn-marka mt-auto align-self-start" href="kontakt.html">Zapisz się</a>
@@ -167,43 +191,78 @@
     <!-- WYRÓŻNIONE PRODUKTY -->
     <section id="produkty" class="sekcja">
       <div class="container">
-        <div class="text-center mb-5">
-          <h2 class="tytul-sekcji">Wyróżnione produkty</h2>
-          <p class="mb-0">Najczęściej wybierane przez naszych klientów w tym miesiącu.</p>
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5">
+          <div>
+            <p class="nadtytul">Bestsellery</p>
+            <h2 class="tytul-sekcji mb-0">Wyróżnione <span>produkty</span></h2>
+          </div>
+          <a class="btn btn-marka" href="sklep.html">Cały sklep</a>
         </div>
         <div class="row g-4">
           <div class="col-md-6 col-lg-4">
-            <article class="card card-marka h-100">
-              <img src="img/produkt-booster.svg" class="card-img-top" width="600" height="600" alt="Czerwony booster z kartami w zafoliowanym opakowaniu">
+            <article class="card card-produkt h-100">
+              <div class="foto">
+                <img src="img/produkt-booster.webp" class="card-img-top" width="600" height="600" alt="Kolorowy japoński booster Pokémon Mega Dream ex z postaciami Pokémonów na opakowaniu">
+              </div>
               <div class="card-body d-flex flex-column">
-                <h3 class="card-title h4">Booster – najnowszy dodatek</h3>
-                <p class="card-text">10 kart w opakowaniu, w tym co najmniej jedna karta holo.</p>
-                <p><span class="badge badge-cena">24,99 zł</span></p>
-                <a class="btn btn-cta mt-auto align-self-start" href="sklep.html">Kup w sklepie</a>
+                <p class="kategoria mb-1">Boostery</p>
+                <h3 class="card-title h4">Booster Mega Dream ex (JP)</h3>
+                <p class="card-text">Japoński booster z 10 kartami i gwarantowaną kartą ex.</p>
+                <div class="d-flex align-items-center justify-content-between mt-auto gap-2">
+                  <span class="cena">29,99 zł</span>
+                  <a class="btn btn-cta" href="sklep.html">Kup teraz</a>
+                </div>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card card-marka h-100">
-              <img src="img/produkt-album.svg" class="card-img-top" width="600" height="600" alt="Granatowy album na karty z żółtą gwiazdą na okładce">
+            <article class="card card-produkt h-100">
+              <div class="foto">
+                <img src="img/produkt-portfolio.webp" class="card-img-top" width="600" height="600" alt="Fioletowe portfolio Ultra PRO na karty z tłoczonym logo Pokémon na okładce">
+              </div>
               <div class="card-body d-flex flex-column">
-                <h3 class="card-title h4">Album na 360 kart</h3>
+                <p class="kategoria mb-1">Akcesoria <span class="badge badge-marka ms-1">Nowość</span></p>
+                <h3 class="card-title h4">Portfolio Ultra PRO na 360 kart</h3>
                 <p class="card-text">Twarda okładka, kieszenie bez kwasu i zamek, który chroni karty przed kurzem.</p>
-                <p><span class="badge badge-cena">89,99 zł</span></p>
-                <a class="btn btn-cta mt-auto align-self-start" href="sklep.html">Kup w sklepie</a>
+                <div class="d-flex align-items-center justify-content-between mt-auto gap-2">
+                  <span class="cena">89,99 zł</span>
+                  <a class="btn btn-cta" href="sklep.html">Kup teraz</a>
+                </div>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-lg-4">
-            <article class="card card-marka h-100">
-              <img src="img/produkt-koszulki.svg" class="card-img-top" width="600" height="600" alt="Stos przezroczystych koszulek ochronnych na karty z czerwonym pudełkiem">
+            <article class="card card-produkt h-100">
+              <div class="foto">
+                <img src="img/karta-mewtwo.webp" class="card-img-top" width="500" height="698" alt="Karta Pokémon Mewtwo z dodatku 151 z fioletową ilustracją">
+              </div>
               <div class="card-body d-flex flex-column">
-                <h3 class="card-title h4">Koszulki ochronne, 100 szt.</h3>
-                <p class="card-text">Matowe koszulki do gry turniejowej, pasują do standardowych kart.</p>
-                <p><span class="badge badge-cena">29,99 zł</span></p>
-                <a class="btn btn-cta mt-auto align-self-start" href="sklep.html">Kup w sklepie</a>
+                <p class="kategoria mb-1">Pojedyncze karty</p>
+                <h3 class="card-title h4">Mewtwo 150/165, Holo Rare</h3>
+                <p class="card-text">Karta z dodatku 151 w stanie Near Mint, zabezpieczona w koszulce i toploaderze.</p>
+                <div class="d-flex align-items-center justify-content-between mt-auto gap-2">
+                  <span class="cena">19,99 zł</span>
+                  <a class="btn btn-cta" href="sklep.html">Kup teraz</a>
+                </div>
               </div>
             </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PASEK CTA -->
+    <section class="pb-5">
+      <div class="container">
+        <div class="pasek-cta">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <h2 class="mb-2">Zagraj z nami w sobotę!</h2>
+              <p class="mb-0">Turniej startuje o 12:00, wpisowe to 20 zł, a każdy uczestnik dostaje booster. Liczba miejsc jest ograniczona.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a class="btn btn-cta btn-lg" href="kontakt.html">Zapisz się na turniej</a>
+            </div>
           </div>
         </div>
       </div>
@@ -215,7 +274,7 @@
     <div class="container">
       <div class="row g-4">
         <div class="col-md-4">
-          <h2>Holo Shop</h2>
+          <p class="marka mb-2">Holo <span>Shop</span></p>
           <p class="mb-0">Sklep z kartami Pokémon TCG i miejsce spotkań kolekcjonerów w Krakowie.</p>
         </div>
         <div class="col-md-4">
