@@ -5,7 +5,7 @@ Pracujesz nad istniejącym serwisem statycznym. Te zasady są stałe. Nie zmieni
 ## Marka (z karty projektu, ZMIEŃ na swoje)
 - Nazwa: Holo Shop (sklep z kartami kolekcjonerskimi Pokémon TCG i akcesoriami, turnieje w lokalu w Krakowie, wysyłka w całej Polsce)
 - Kolory: primary #1e3a8a, secondary #facc15, CTA #c62828, tekst #1f2937
-- Kroje: nagłówki "Fredoka", tekst "Nunito Sans" (Google Fonts)
+- Kroje: nagłówki "Baloo 2", tekst "Nunito Sans" (Google Fonts)
 - Język treści: polski. Ton: przyjazny, entuzjastyczny, ale rzeczowy; mówimy do klienta na „Ty”
 
 ## Technologia
