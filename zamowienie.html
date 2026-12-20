@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zamówienie – dane i dostawa | Holo Shop</title>
+  <meta name="description" content="Złóż zamówienie w Holo Shop: podaj dane, wybierz dostawę paczkomatem, kurierem lub odbiór w Krakowie i zapłać BLIK-iem lub przelewem.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Zamówienie – Holo Shop">
+  <meta property="og:description" content="Formularz zamówienia: dane, dostawa i płatność w sklepie Holo Shop.">
+  <meta property="og:image" content="https://cozakot.github.io/rwd-holo-shop/img/og-image.png">
+  <meta property="og:url" content="https://cozakot.github.io/rwd-holo-shop/zamowienie.html">
+
+  <!-- Kroje z karty projektu: Baloo 2 (nagłówki), Nunito Sans (tekst) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Jedyny plik własnych stylów -->
+  <link href="style.css?v=5" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CheckoutPage",
+    "name": "Zamówienie – Holo Shop",
+    "url": "https://cozakot.github.io/rwd-holo-shop/zamowienie.html",
+    "description": "Formularz zamówienia: dane, dostawa i płatność.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Holo Shop",
+      "url": "https://cozakot.github.io/rwd-holo-shop/"
+    },
+    "publisher": {
+      "@type": "Store",
+      "name": "Holo Shop",
+      "url": "https://cozakot.github.io/rwd-holo-shop/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-marka" aria-label="Menu główne">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="img/logo-holoshop-jasne.webp" width="438" height="96" alt="Holo Shop"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuGlowne" aria-controls="menuGlowne" aria-expanded="false" aria-label="Pokaż menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuGlowne">
+          <ul class="navbar-nav ms-auto gap-lg-1 py-2 py-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Strona główna</a></li>
+            <li class="nav-item"><a class="nav-link" href="sklep.html">Sklep</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+            <li class="nav-item"><a class="nav-link" href="konto.html">Konto</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="koszyk.html">Koszyk <span class="badge badge-koszyk ms-1">2<span class="visually-hidden"> produkty w koszyku</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="naglowek-strony">
+      <div class="container">
+        <nav aria-label="Okruszki">
+          <ol class="breadcrumb breadcrumb-marka">
+            <li class="breadcrumb-item"><a href="index.html">Strona główna</a></li>
+            <li class="breadcrumb-item"><a href="koszyk.html">Koszyk</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Zamówienie</li>
+          </ol>
+        </nav>
+        <h1>Zamówienie</h1>
+        <p class="lead mb-0">Uzupełnij dane i wybierz sposób dostawy oraz płatności. Pola oznaczone gwiazdką są wymagane.</p>
+      </div>
+    </section>
+
+    <section class="sekcja">
+      <div class="container">
+        <form class="row g-4 g-lg-5" action="konto.html" method="get">
+          <div class="col-lg-8 d-flex flex-column gap-4">
+            <fieldset class="sekcja-formularza">
+              <legend class="visually-hidden">Dane kupującego</legend>
+              <h2><span class="krok" aria-hidden="true">1</span>Twoje dane</h2>
+              <div class="row g-3 mt-1">
+                  <div class="col-md-6">
+                    <label for="imie" class="form-label">Imię *</label>
+                    <input type="text" class="form-control" id="imie" name="imie" autocomplete="given-name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="nazwisko" class="form-label">Nazwisko *</label>
+                    <input type="text" class="form-control" id="nazwisko" name="nazwisko" autocomplete="family-name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">E-mail *</label>
+                    <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="telefon" class="form-label">Telefon *</label>
+                    <input type="tel" class="form-control" id="telefon" name="telefon" autocomplete="tel" required>
+                  </div>
+              </div>
+            </fieldset>
+            <fieldset class="sekcja-formularza">
+              <legend class="visually-hidden">Adres dostawy</legend>
+              <h2><span class="krok" aria-hidden="true">2</span>Adres dostawy</h2>
+              <div class="row g-3 mt-1">
+                  <div class="col-12">
+                    <label for="ulica" class="form-label">Ulica i numer *</label>
+                    <input type="text" class="form-control" id="ulica" name="ulica" autocomplete="street-address" required>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="kod" class="form-label">Kod pocztowy *</label>
+                    <input type="text" class="form-control" id="kod" name="kod" autocomplete="postal-code" required>
+                  </div>
+                  <div class="col-md-8">
+                    <label for="miasto" class="form-label">Miejscowość *</label>
+                    <input type="text" class="form-control" id="miasto" name="miasto" autocomplete="address-level2" required>
+                  </div>
+              </div>
+            </fieldset>
+            <fieldset class="sekcja-formularza">
+              <legend class="visually-hidden">Sposób dostawy</legend>
+              <h2><span class="krok" aria-hidden="true">3</span>Dostawa</h2>
+              <div class="d-flex flex-column gap-2 mt-3">
+                  <label class="opcja" for="dostawaPaczkomat">
+                    <input class="form-check-input" type="radio" name="dostawa" id="dostawaPaczkomat" value="dostawaPaczkomat" checked>
+                    Paczkomat InPost<span>12,99 zł</span>
+                  </label>
+                  <label class="opcja" for="dostawaKurier">
+                    <input class="form-check-input" type="radio" name="dostawa" id="dostawaKurier" value="dostawaKurier">
+                    Kurier DPD<span>16,99 zł</span>
+                  </label>
+                  <label class="opcja" for="dostawaOdbior">
+                    <input class="form-check-input" type="radio" name="dostawa" id="dostawaOdbior" value="dostawaOdbior">
+                    Odbiór w sklepie, Kraków<span>0,00 zł</span>
+                  </label>
+              </div>
+            </fieldset>
+            <fieldset class="sekcja-formularza">
+              <legend class="visually-hidden">Sposób płatności</legend>
+              <h2><span class="krok" aria-hidden="true">4</span>Płatność</h2>
+              <div class="d-flex flex-column gap-2 mt-3">
+                  <label class="opcja" for="platnoscBlik">
+                    <input class="form-check-input" type="radio" name="platnosc" id="platnoscBlik" value="platnoscBlik" checked>
+                    BLIK<span>bez opłat</span>
+                  </label>
+                  <label class="opcja" for="platnoscPrzelew">
+                    <input class="form-check-input" type="radio" name="platnosc" id="platnoscPrzelew" value="platnoscPrzelew">
+                    Szybki przelew<span>bez opłat</span>
+                  </label>
+                  <label class="opcja" for="platnoscPobranie">
+                    <input class="form-check-input" type="radio" name="platnosc" id="platnoscPobranie" value="platnoscPobranie">
+                    Za pobraniem<span>5,00 zł</span>
+                  </label>
+              </div>
+              <div class="mt-3">
+                <label for="uwagi" class="form-label">Uwagi do zamówienia</label>
+                <textarea class="form-control" id="uwagi" name="uwagi" rows="3"></textarea>
+              </div>
+            </fieldset>
+          </div>
+          <div class="col-lg-4">
+            <div class="podsumowanie">
+              <h2>Twoje zamówienie</h2>
+              <ul class="list-unstyled mb-3">
+                <li class="d-flex justify-content-between gap-3 py-1"><span>Booster Mega Dream ex (JP) × 2</span><span class="text-nowrap">59,98 zł</span></li>
+                <li class="d-flex justify-content-between gap-3 py-1"><span>Portfolio Ultra PRO na 360 kart × 1</span><span class="text-nowrap">89,99 zł</span></li>
+                <li class="d-flex justify-content-between gap-3 py-1"><span>Dostawa: Paczkomat</span><span class="text-nowrap">12,99 zł</span></li>
+              </ul>
+              <p class="d-flex justify-content-between suma border-top pt-3">Razem <span>162,96 zł</span></p>
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="zgoda" name="zgoda" required>
+                <label class="form-check-label small" for="zgoda">Akceptuję regulamin i <a href="polityka-prywatnosci.html">politykę prywatności</a> *</label>
+              </div>
+              <button type="submit" class="btn btn-cta btn-lg w-100">Zamawiam i płacę</button>
+              <a class="btn btn-tag w-100 mt-2" href="koszyk.html">← Wróć do koszyka</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="stopka">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <p class="marka mb-2">Holo <span>Shop</span></p>
+          <p class="mb-0">Sklep z kartami Pokémon TCG i miejsce spotkań kolekcjonerów w Krakowie.</p>
+        </div>
+        <div class="col-md-4">
+          <h2>Kontakt</h2>
+          <address class="mb-0">
+            ul. Karmelicka 21, 31-128 Kraków<br>
+            tel. <a href="tel:+48600123456">600 123 456</a><br>
+            e-mail: <a href="mailto:kontakt@holoshop.pl">kontakt@holoshop.pl</a><br>
+            pon.–pt. 12:00–20:00, sob. 10:00–18:00
+          </address>
+        </div>
+        <div class="col-md-4">
+          <h2>Na skróty</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="sklep.html">Sklep</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="konto.html">Moje konto</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="stopka-dol text-center small">
+        © 2026 Holo Shop. Pokémon jest znakiem towarowym jego właścicieli; Holo Shop jest niezależnym sprzedawcą.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
