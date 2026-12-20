@@ -58,6 +58,8 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: -0.01em;
 }
 
+.navbar-brand img { height: 40px; width: auto; }
+
 .sekcja {
   padding-block: 5rem;
 }
