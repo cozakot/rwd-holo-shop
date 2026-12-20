@@ -26,6 +26,9 @@
   --kolor-menu-tlo: rgba(20, 42, 102, 0.92);
   --kolor-poswiata-zolta: rgba(250, 204, 21, 0.28);
   --kolor-poswiata-czerwona: rgba(198, 40, 40, 0.3);
+  --kolor-poswiata-niebieska: rgba(30, 58, 138, 0.25);
+  --kolor-tekst-drugorzedny: #4b5563;
+  --kolor-jasny-przygaszony: rgba(255, 255, 255, 0.85);
 
   --kroj-naglowki: "Baloo 2", system-ui, sans-serif;
   --kroj-tekst: "Nunito Sans", system-ui, sans-serif;
@@ -439,4 +442,591 @@ h1, h2, h3, h4, h5, h6,
   .card-produkt .card-img-top {
     transition: none;
   }
+}
+
+/* ---------------------------------------------------------
+   PODSTRONY: nagłówek strony, okruszki, menu (koszyk)
+   --------------------------------------------------------- */
+.naglowek-strony {
+  color: #fff;
+  padding-block: 2.5rem 3rem;
+  background:
+    radial-gradient(circle at 85% 20%, var(--kolor-poswiata-zolta), transparent 35%),
+    linear-gradient(135deg, var(--kolor-wiodacy-najciemniejszy), var(--kolor-wiodacy));
+}
+
+.naglowek-strony h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+}
+
+.naglowek-strony h1 span {
+  color: var(--kolor-pomocniczy);
+}
+
+.naglowek-strony .lead {
+  max-width: 42rem;
+  color: var(--kolor-jasny-przygaszony);
+}
+
+.breadcrumb-marka {
+  --bs-breadcrumb-divider-color: var(--kolor-jasny-przygaszony);
+  --bs-breadcrumb-item-active-color: var(--kolor-pomocniczy);
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.breadcrumb-marka a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.breadcrumb-marka a:hover,
+.breadcrumb-marka a:focus-visible {
+  color: var(--kolor-pomocniczy);
+  text-decoration: underline;
+}
+
+.badge-koszyk {
+  background-color: var(--kolor-cta);
+  color: #fff;
+  border-radius: 2rem;
+}
+
+/* Wspólne bloki w pasku bocznym */
+.blok-boczny {
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: var(--promien);
+  padding: 1.5rem;
+  background-color: #fff;
+}
+
+.blok-boczny h2 {
+  font-size: 1.3rem;
+  color: var(--kolor-wiodacy);
+  margin-bottom: 1rem;
+}
+
+/* Formularze */
+.form-control,
+.form-select {
+  border-color: var(--kolor-obramowanie);
+  border-radius: 0.75rem;
+  min-height: 44px;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--kolor-wiodacy);
+  box-shadow: 0 0 0 0.25rem var(--kolor-poswiata-niebieska);
+}
+
+.form-check-input:checked {
+  background-color: var(--kolor-wiodacy);
+  border-color: var(--kolor-wiodacy);
+}
+
+.form-label {
+  font-weight: 700;
+}
+
+/* Lista (list-group) w kolorach marki */
+.list-group-marka .list-group-item {
+  border-color: var(--kolor-obramowanie);
+  color: var(--kolor-tekst);
+}
+
+.list-group-marka .list-group-item-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+}
+
+.list-group-marka .list-group-item-action:hover,
+.list-group-marka .list-group-item-action:focus-visible {
+  background-color: var(--kolor-tlo-jasne);
+  color: var(--kolor-wiodacy);
+}
+
+.list-group-marka .list-group-item.active {
+  background-color: var(--kolor-wiodacy);
+  border-color: var(--kolor-wiodacy);
+  color: #fff;
+}
+
+.badge-licznik {
+  background-color: var(--kolor-wiodacy);
+  color: #fff;
+  border-radius: 2rem;
+}
+
+/* Tabele */
+.table-responsive {
+  position: relative;
+}
+
+.tabela-marka {
+  --bs-table-hover-bg: var(--kolor-tlo-jasne);
+  vertical-align: middle;
+}
+
+.tabela-marka thead th {
+  background-color: var(--kolor-wiodacy);
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------
+   BLOG
+   --------------------------------------------------------- */
+.card-wpis {
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: var(--promien);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-wpis:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1.25rem 3rem var(--kolor-cien);
+}
+
+.card-wpis .card-img-top {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+}
+
+.card-wpis .card-title a {
+  color: var(--kolor-wiodacy);
+  text-decoration: none;
+}
+
+.card-wpis .card-title a:hover,
+.card-wpis .card-title a:focus-visible {
+  text-decoration: underline;
+}
+
+.meta-wpisu {
+  font-size: 0.9rem;
+  color: var(--kolor-tekst-drugorzedny);
+}
+
+.badge-kategoria {
+  background-color: var(--kolor-wiodacy);
+  color: #fff;
+  border-radius: 2rem;
+  padding: 0.45em 0.85em;
+}
+
+.link-dalej {
+  font-weight: 700;
+  color: var(--kolor-cta);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.link-dalej:hover,
+.link-dalej:focus-visible {
+  color: var(--kolor-cta-ciemny);
+  text-decoration: underline;
+}
+
+/* Paginacja w kolorach marki */
+.pagination-marka {
+  --bs-pagination-color: var(--kolor-wiodacy);
+  --bs-pagination-border-color: var(--kolor-obramowanie);
+  --bs-pagination-hover-color: var(--kolor-wiodacy-ciemny);
+  --bs-pagination-hover-bg: var(--kolor-tlo-jasne);
+  --bs-pagination-hover-border-color: var(--kolor-wiodacy);
+  --bs-pagination-focus-box-shadow: 0 0 0 0.25rem var(--kolor-poswiata-niebieska);
+  --bs-pagination-active-bg: var(--kolor-wiodacy);
+  --bs-pagination-active-border-color: var(--kolor-wiodacy);
+  --bs-pagination-disabled-color: var(--kolor-tekst-drugorzedny);
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.pagination-marka .page-item .page-link {
+  border-radius: 2rem;
+  margin-left: 0;
+}
+
+/* Polecane wpisy w pasku bocznym */
+.polecany {
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+  text-decoration: none;
+  color: var(--kolor-tekst);
+  min-height: 44px;
+}
+
+.polecany img {
+  width: 96px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  flex-shrink: 0;
+}
+
+.polecany strong {
+  display: block;
+  color: var(--kolor-wiodacy);
+  line-height: 1.3;
+}
+
+.polecany:hover strong,
+.polecany:focus-visible strong {
+  text-decoration: underline;
+}
+
+/* Pojedynczy wpis */
+.artykul {
+  font-size: 1.075rem;
+  line-height: 1.75;
+}
+
+.artykul h2 {
+  color: var(--kolor-wiodacy);
+  margin-top: 2.5rem;
+}
+
+.artykul h3 {
+  color: var(--kolor-wiodacy);
+  margin-top: 1.75rem;
+  font-size: 1.35rem;
+}
+
+.artykul .zdjecie-glowne {
+  border-radius: var(--promien);
+}
+
+.blockquote-marka {
+  border-left: 0.4rem solid var(--kolor-pomocniczy);
+  background-color: var(--kolor-tlo-jasne);
+  border-radius: 0 var(--promien) var(--promien) 0;
+  padding: 1.5rem 1.75rem;
+  margin-block: 2rem;
+}
+
+.blockquote-marka .blockquote {
+  font-family: var(--kroj-naglowki);
+  font-size: 1.35rem;
+  color: var(--kolor-wiodacy);
+}
+
+.blockquote-marka .blockquote-footer {
+  color: var(--kolor-tekst-drugorzedny);
+  margin-bottom: 0;
+}
+
+.artykul figure figcaption {
+  color: var(--kolor-tekst-drugorzedny);
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.artykul .figura-karta img {
+  max-width: 320px;
+  border-radius: 1rem;
+  box-shadow: 0 1rem 2.5rem var(--kolor-cien);
+}
+
+.btn-tag {
+  --bs-btn-color: var(--kolor-wiodacy);
+  --bs-btn-bg: var(--kolor-tlo-jasne);
+  --bs-btn-border-color: var(--kolor-obramowanie);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--kolor-wiodacy);
+  --bs-btn-hover-border-color: var(--kolor-wiodacy);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--kolor-wiodacy);
+  --bs-btn-active-border-color: var(--kolor-wiodacy);
+  padding-inline: 1rem;
+  font-size: 0.9rem;
+}
+
+.autor-notka {
+  background-color: var(--kolor-tlo-jasne);
+  border-radius: var(--promien);
+  padding: 1.5rem;
+}
+
+.autor-notka img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+
+.autor-notka h2 {
+  font-size: 1.3rem;
+  color: var(--kolor-wiodacy);
+}
+
+.nawigacja-wpisow a {
+  display: block;
+  height: 100%;
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: var(--promien);
+  padding: 1rem 1.25rem;
+  text-decoration: none;
+  color: var(--kolor-tekst);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.nawigacja-wpisow a:hover,
+.nawigacja-wpisow a:focus-visible {
+  border-color: var(--kolor-wiodacy);
+  background-color: var(--kolor-tlo-jasne);
+}
+
+.nawigacja-wpisow small {
+  color: var(--kolor-tekst-drugorzedny);
+  font-weight: 700;
+}
+
+.nawigacja-wpisow strong {
+  display: block;
+  color: var(--kolor-wiodacy);
+}
+
+.komentarz {
+  display: flex;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--kolor-obramowanie);
+}
+
+.awatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--kolor-wiodacy);
+  color: var(--kolor-pomocniczy);
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------------
+   SKLEP: katalog, produkt, koszyk, zamówienie, konto
+   --------------------------------------------------------- */
+.pasek-wynikow {
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: var(--promien);
+  padding: 0.75rem 1rem;
+}
+
+.galeria-produktu {
+  border-radius: calc(var(--promien) * 1.5);
+  background: radial-gradient(circle at 50% 40%, #fff, var(--kolor-tlo-jasne) 70%);
+  padding: 2rem;
+}
+
+.galeria-produktu img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.cena-duza {
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+  font-size: 2.4rem;
+  color: var(--kolor-tekst);
+  line-height: 1;
+}
+
+.btn-wariant {
+  --bs-btn-color: var(--kolor-wiodacy);
+  --bs-btn-border-color: var(--kolor-obramowanie);
+  --bs-btn-hover-color: var(--kolor-wiodacy);
+  --bs-btn-hover-bg: var(--kolor-tlo-jasne);
+  --bs-btn-hover-border-color: var(--kolor-wiodacy);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--kolor-wiodacy);
+  --bs-btn-active-border-color: var(--kolor-wiodacy);
+  border-radius: 0.75rem;
+}
+
+.btn-check:checked + .btn-wariant {
+  color: #fff;
+  background-color: var(--kolor-wiodacy);
+  border-color: var(--kolor-wiodacy);
+}
+
+.pole-ilosc {
+  max-width: 7rem;
+}
+
+.nav-tabs-marka {
+  --bs-nav-tabs-border-color: var(--kolor-obramowanie);
+  --bs-nav-tabs-link-active-color: var(--kolor-wiodacy);
+  --bs-nav-tabs-link-active-border-color: var(--kolor-obramowanie) var(--kolor-obramowanie) #fff;
+  --bs-nav-link-color: var(--kolor-tekst);
+  --bs-nav-link-hover-color: var(--kolor-wiodacy);
+  font-weight: 700;
+}
+
+.nav-tabs-marka .nav-link.active {
+  box-shadow: inset 0 3px 0 var(--kolor-pomocniczy);
+}
+
+.lista-zalet li {
+  padding-block: 0.35rem;
+}
+
+.lista-zalet li::before {
+  content: "★";
+  color: var(--kolor-wiodacy);
+  margin-right: 0.5rem;
+}
+
+.miniatura-koszyk {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 0.75rem;
+  background-color: var(--kolor-tlo-jasne);
+  padding: 0.25rem;
+}
+
+.btn-usun {
+  --bs-btn-color: var(--kolor-cta);
+  --bs-btn-border-color: var(--kolor-obramowanie);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--kolor-cta);
+  --bs-btn-hover-border-color: var(--kolor-cta);
+  padding-inline: 1rem;
+}
+
+.podsumowanie {
+  border: 0;
+  border-radius: var(--promien);
+  background-color: var(--kolor-tlo-jasne);
+  padding: 1.5rem;
+}
+
+.podsumowanie h2 {
+  font-size: 1.4rem;
+  color: var(--kolor-wiodacy);
+}
+
+.podsumowanie .suma {
+  font-family: var(--kroj-naglowki);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.sekcja-formularza {
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: var(--promien);
+  padding: 1.5rem;
+}
+
+.sekcja-formularza h2 {
+  font-size: 1.35rem;
+  color: var(--kolor-wiodacy);
+}
+
+.krok {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: var(--kolor-pomocniczy);
+  color: var(--kolor-tekst);
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+.opcja {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  border: 1px solid var(--kolor-obramowanie);
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+  min-height: 44px;
+}
+
+.opcja .form-check-input {
+  margin-top: 0;
+  flex-shrink: 0;
+}
+
+.opcja span {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.status {
+  border-radius: 2rem;
+  padding: 0.45em 0.85em;
+}
+
+.status-dostarczone {
+  background-color: var(--kolor-wiodacy);
+  color: #fff;
+}
+
+.status-w-drodze {
+  background-color: var(--kolor-pomocniczy);
+  color: var(--kolor-tekst);
+}
+
+.status-anulowane {
+  background-color: var(--kolor-cta);
+  color: #fff;
+}
+
+/* ---------------------------------------------------------
+   KONTAKT, POLITYKA PRYWATNOŚCI, 404
+   --------------------------------------------------------- */
+.dane-kontaktowe dt {
+  color: var(--kolor-wiodacy);
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.dane-kontaktowe dd {
+  margin-bottom: 1rem;
+}
+
+.mapa {
+  border-radius: var(--promien);
+  overflow: hidden;
+  border: 1px solid var(--kolor-obramowanie);
+}
+
+.mapa iframe {
+  border: 0;
+}
+
+.tekst-prawny h2 {
+  color: var(--kolor-wiodacy);
+  font-size: 1.5rem;
+  margin-top: 2rem;
+}
+
+.blad-404 {
+  font-family: var(--kroj-naglowki);
+  font-weight: 600;
+  font-size: clamp(6rem, 20vw, 11rem);
+  line-height: 1;
+  color: var(--kolor-pomocniczy);
 }

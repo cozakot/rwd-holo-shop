@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog Holo Shop – poradniki o kartach Pokémon TCG</title>
+  <meta name="description" content="Blog sklepu Holo Shop: poradniki o kolekcjonowaniu kart Pokémon, nowości z rynku TCG i relacje z turniejów w Krakowie.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Blog Holo Shop – poradniki, nowości i turnieje">
+  <meta property="og:description" content="Jak przechowywać karty, jak rozpoznać podróbkę i co słychać na turniejach. Czytaj blog Holo Shop.">
+  <meta property="og:image" content="https://cozakot.github.io/rwd-holo-shop/img/og-image.png">
+  <meta property="og:url" content="https://cozakot.github.io/rwd-holo-shop/blog.html">
+
+  <!-- Kroje z karty projektu: Baloo 2 (nagłówki), Nunito Sans (tekst) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Jedyny plik własnych stylów -->
+  <link href="style.css?v=5" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Blog Holo Shop",
+    "url": "https://cozakot.github.io/rwd-holo-shop/blog.html",
+    "description": "Poradniki o kartach Pokémon TCG, nowości i relacje z turniejów Holo Shop.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Holo Shop",
+      "url": "https://cozakot.github.io/rwd-holo-shop/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cozakot.github.io/rwd-holo-shop/img/logo_holoshop.png"
+      }
+    },
+    "blogPost": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Jak przechowywać karty, żeby nie straciły wartości",
+        "datePublished": "2026-12-12",
+        "url": "https://cozakot.github.io/rwd-holo-shop/single.html",
+        "image": "https://cozakot.github.io/rwd-holo-shop/img/blog-przechowywanie.webp",
+        "author": {
+          "@type": "Person",
+          "name": "Marta Lis"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Jak odróżnić oryginalną kartę Pokémon od podróbki",
+        "datePublished": "2026-12-05",
+        "url": "https://cozakot.github.io/rwd-holo-shop/single.html",
+        "image": "https://cozakot.github.io/rwd-holo-shop/img/blog-podrobki.webp",
+        "author": {
+          "@type": "Person",
+          "name": "Marta Lis"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Japońskie boostery: czy warto je kupować?",
+        "datePublished": "2026-11-28",
+        "url": "https://cozakot.github.io/rwd-holo-shop/single.html",
+        "image": "https://cozakot.github.io/rwd-holo-shop/img/blog-japonskie.webp",
+        "author": {
+          "@type": "Person",
+          "name": "Marta Lis"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Pokémon TCG od zera: zasady gry dla początkujących",
+        "datePublished": "2026-11-21",
+        "url": "https://cozakot.github.io/rwd-holo-shop/single.html",
+        "image": "https://cozakot.github.io/rwd-holo-shop/img/blog-zasady.webp",
+        "author": {
+          "@type": "Person",
+          "name": "Marta Lis"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Relacja z turnieju: 32 graczy i finał do ostatniej karty",
+        "datePublished": "2026-11-14",
+        "url": "https://cozakot.github.io/rwd-holo-shop/single.html",
+        "image": "https://cozakot.github.io/rwd-holo-shop/img/blog-turniej.webp",
+        "author": {
+          "@type": "Person",
+          "name": "Marta Lis"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Ile są warte stare karty holo z lat 90.?",
+        "datePublished": "2026-11-07",
+        "url": "https://cozakot.github.io/rwd-holo-shop/single.html",
+        "image": "https://cozakot.github.io/rwd-holo-shop/img/blog-stare-karty.webp",
+        "author": {
+          "@type": "Person",
+          "name": "Marta Lis"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-marka" aria-label="Menu główne">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="img/logo-holoshop-jasne.webp" width="438" height="96" alt="Holo Shop"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuGlowne" aria-controls="menuGlowne" aria-expanded="false" aria-label="Pokaż menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuGlowne">
+          <ul class="navbar-nav ms-auto gap-lg-1 py-2 py-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Strona główna</a></li>
+            <li class="nav-item"><a class="nav-link" href="sklep.html">Sklep</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+            <li class="nav-item"><a class="nav-link" href="konto.html">Konto</a></li>
+            <li class="nav-item"><a class="nav-link" href="koszyk.html">Koszyk <span class="badge badge-koszyk ms-1">2<span class="visually-hidden"> produkty w koszyku</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="naglowek-strony">
+      <div class="container">
+        <nav aria-label="Okruszki">
+          <ol class="breadcrumb breadcrumb-marka">
+            <li class="breadcrumb-item"><a href="index.html">Strona główna</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Blog</li>
+          </ol>
+        </nav>
+        <h1>Blog <span>Holo Shop</span></h1>
+        <p class="lead mb-0">Poradniki dla kolekcjonerów i graczy, nowości z rynku kart Pokémon i relacje z naszych sobotnich turniejów.</p>
+      </div>
+    </section>
+
+    <section class="sekcja">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-8">
+            <h2 class="visually-hidden">Najnowsze wpisy</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col">
+            <article class="card card-wpis h-100">
+              <img src="img/blog-przechowywanie.webp" class="card-img-top" width="1200" height="675" alt="Fioletowe portfolio na karty i karta Mewtwo w koszulce na jasnym tle">
+              <div class="card-body d-flex flex-column">
+                <p class="meta-wpisu d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="badge badge-kategoria">Kolekcjonowanie</span>
+                  <time datetime="2026-12-12">12 grudnia 2026</time>
+                </p>
+                <h3 class="card-title h4"><a href="single.html">Jak przechowywać karty, żeby nie straciły wartości</a></h3>
+                <p class="card-text">Wilgoć, słońce i zwykła gumka recepturka potrafią zniszczyć kartę szybciej niż lata grania. Podpowiadamy, jakie koszulki, toploadery i albumy naprawdę chronią kolekcję.</p>
+                <a class="link-dalej mt-auto" href="single.html">Czytaj dalej<span class="visually-hidden">: Jak przechowywać karty, żeby nie straciły wartości</span> →</a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card card-wpis h-100">
+              <img src="img/blog-podrobki.webp" class="card-img-top" width="1200" height="675" alt="Karty Pokémon Mewtwo i Charizard ułożone obok siebie na granatowym tle">
+              <div class="card-body d-flex flex-column">
+                <p class="meta-wpisu d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="badge badge-kategoria">Poradniki</span>
+                  <time datetime="2026-12-05">5 grudnia 2026</time>
+                </p>
+                <h3 class="card-title h4"><a href="single.html">Jak odróżnić oryginalną kartę Pokémon od podróbki</a></h3>
+                <p class="card-text">Podróbki są coraz lepsze, ale wciąż zdradzają je druk, kolory i brzegi karty. Pokazujemy pięć testów, które zrobisz w domu bez specjalnego sprzętu.</p>
+                <a class="link-dalej mt-auto" href="single.html">Czytaj dalej<span class="visually-hidden">: Jak odróżnić oryginalną kartę Pokémon od podróbki</span> →</a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card card-wpis h-100">
+              <img src="img/blog-japonskie.webp" class="card-img-top" width="1200" height="675" alt="Kolorowy japoński booster Pokémon Mega Dream ex na żółtym tle">
+              <div class="card-body d-flex flex-column">
+                <p class="meta-wpisu d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="badge badge-kategoria">Nowości</span>
+                  <time datetime="2026-11-28">28 listopada 2026</time>
+                </p>
+                <h3 class="card-title h4"><a href="single.html">Japońskie boostery: czy warto je kupować?</a></h3>
+                <p class="card-text">Japońskie wydania mają mniej kart w paczce, ale lepszą jakość druku i często wcześniejsze premiery. Sprawdzamy, dla kogo są dobrym wyborem.</p>
+                <a class="link-dalej mt-auto" href="single.html">Czytaj dalej<span class="visually-hidden">: Japońskie boostery: czy warto je kupować?</span> →</a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card card-wpis h-100">
+              <img src="img/blog-zasady.webp" class="card-img-top" width="1200" height="675" alt="Karty Mewtwo i Bulbasaur ułożone naprzeciw siebie jak na stole do gry">
+              <div class="card-body d-flex flex-column">
+                <p class="meta-wpisu d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="badge badge-kategoria">Poradniki</span>
+                  <time datetime="2026-11-21">21 listopada 2026</time>
+                </p>
+                <h3 class="card-title h4"><a href="single.html">Pokémon TCG od zera: zasady gry dla początkujących</a></h3>
+                <p class="card-text">Talia 60 kart, sześć kart nagród i trzy rodzaje kart w ręce. Tłumaczymy krok po kroku, jak wygląda pierwsza tura i jak wygrać partię.</p>
+                <a class="link-dalej mt-auto" href="single.html">Czytaj dalej<span class="visually-hidden">: Pokémon TCG od zera: zasady gry dla początkujących</span> →</a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card card-wpis h-100">
+              <img src="img/blog-turniej.webp" class="card-img-top" width="1200" height="675" alt="Trzy karty Pokémon ułożone w wachlarz na granatowym tle">
+              <div class="card-body d-flex flex-column">
+                <p class="meta-wpisu d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="badge badge-kategoria">Turnieje</span>
+                  <time datetime="2026-11-14">14 listopada 2026</time>
+                </p>
+                <h3 class="card-title h4"><a href="single.html">Relacja z turnieju: 32 graczy i finał do ostatniej karty</a></h3>
+                <p class="card-text">Listopadowy turniej w formacie Standard przyciągnął rekordową liczbę graczy. Finał rozstrzygnął się w ostatniej turze, a zwycięzca grał talią zbudowaną w naszym sklepie.</p>
+                <a class="link-dalej mt-auto" href="single.html">Czytaj dalej<span class="visually-hidden">: Relacja z turnieju: 32 graczy i finał do ostatniej karty</span> →</a>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card card-wpis h-100">
+              <img src="img/blog-stare-karty.webp" class="card-img-top" width="1200" height="675" alt="Błyszcząca karta holo Charizard na żółtym tle">
+              <div class="card-body d-flex flex-column">
+                <p class="meta-wpisu d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="badge badge-kategoria">Kolekcjonowanie</span>
+                  <time datetime="2026-11-07">7 listopada 2026</time>
+                </p>
+                <h3 class="card-title h4"><a href="single.html">Ile są warte stare karty holo z lat 90.?</a></h3>
+                <p class="card-text">Karty z pierwszych edycji potrafią kosztować więcej niż samochód, ale tylko w idealnym stanie. Wyjaśniamy, od czego naprawdę zależy cena starej karty.</p>
+                <a class="link-dalej mt-auto" href="single.html">Czytaj dalej<span class="visually-hidden">: Ile są warte stare karty holo z lat 90.?</span> →</a>
+              </div>
+            </article>
+          </div>
+            </div>
+            <nav class="mt-5" aria-label="Strony z wpisami">
+              <ul class="pagination pagination-marka justify-content-center flex-wrap">
+                <li class="page-item disabled"><span class="page-link">←<span class="visually-hidden"> Poprzednia strona</span></span></li>
+                <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+                <li class="page-item"><a class="page-link" href="blog.html?strona=2">2</a></li>
+                <li class="page-item"><a class="page-link" href="blog.html?strona=3">3</a></li>
+                <li class="page-item"><a class="page-link" href="blog.html?strona=2">→<span class="visually-hidden"> Następna strona</span></a></li>
+              </ul>
+            </nav>
+          </div>
+        <aside class="col-lg-4" aria-label="Pasek boczny bloga">
+          <div class="d-flex flex-column gap-4">
+            <div class="blok-boczny">
+              <h2>Szukaj na blogu</h2>
+              <form action="blog.html" method="get" role="search">
+                <label for="szukajBlog" class="visually-hidden">Szukaj wpisów</label>
+                <div class="input-group">
+                  <input type="search" class="form-control" id="szukajBlog" name="q" placeholder="np. koszulki, turniej">
+                  <button class="btn btn-marka" type="submit">Szukaj</button>
+                </div>
+              </form>
+            </div>
+            <div class="blok-boczny">
+              <h2>Kategorie</h2>
+              <div class="list-group list-group-marka">
+              <a class="list-group-item list-group-item-action" href="blog.html?kategoria=poradniki">Poradniki <span class="badge badge-licznik">6</span></a>
+              <a class="list-group-item list-group-item-action" href="blog.html?kategoria=kolekcjonowanie">Kolekcjonowanie <span class="badge badge-licznik">5</span></a>
+              <a class="list-group-item list-group-item-action" href="blog.html?kategoria=nowości">Nowości <span class="badge badge-licznik">4</span></a>
+              <a class="list-group-item list-group-item-action" href="blog.html?kategoria=turnieje">Turnieje <span class="badge badge-licznik">3</span></a>
+              </div>
+            </div>
+            <div class="blok-boczny">
+              <h2>Polecane wpisy</h2>
+              <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+              <li><a class="polecany" href="single.html"><img src="img/blog-podrobki.webp" width="1200" height="675" alt="Karty Pokémon Mewtwo i Charizard ułożone obok siebie na granatowym tle"><span><strong>Jak odróżnić oryginalną kartę Pokémon od podróbki</strong><small class="meta-wpisu">5 grudnia 2026</small></span></a></li>
+              <li><a class="polecany" href="single.html"><img src="img/blog-zasady.webp" width="1200" height="675" alt="Karty Mewtwo i Bulbasaur ułożone naprzeciw siebie jak na stole do gry"><span><strong>Pokémon TCG od zera: zasady gry dla początkujących</strong><small class="meta-wpisu">21 listopada 2026</small></span></a></li>
+              <li><a class="polecany" href="single.html"><img src="img/blog-stare-karty.webp" width="1200" height="675" alt="Błyszcząca karta holo Charizard na żółtym tle"><span><strong>Ile są warte stare karty holo z lat 90.?</strong><small class="meta-wpisu">7 listopada 2026</small></span></a></li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="stopka">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <p class="marka mb-2">Holo <span>Shop</span></p>
+          <p class="mb-0">Sklep z kartami Pokémon TCG i miejsce spotkań kolekcjonerów w Krakowie.</p>
+        </div>
+        <div class="col-md-4">
+          <h2>Kontakt</h2>
+          <address class="mb-0">
+            ul. Karmelicka 21, 31-128 Kraków<br>
+            tel. <a href="tel:+48600123456">600 123 456</a><br>
+            e-mail: <a href="mailto:kontakt@holoshop.pl">kontakt@holoshop.pl</a><br>
+            pon.–pt. 12:00–20:00, sob. 10:00–18:00
+          </address>
+        </div>
+        <div class="col-md-4">
+          <h2>Na skróty</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="sklep.html">Sklep</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="konto.html">Moje konto</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="stopka-dol text-center small">
+        © 2026 Holo Shop. Pokémon jest znakiem towarowym jego właścicieli; Holo Shop jest niezależnym sprzedawcą.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
